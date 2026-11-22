@@ -19,7 +19,7 @@ export const nav = [
 export const stats = [
   { value: "10+", label: "Années d'expérience" },
   { value: "500+", label: "Clients satisfaits" },
-  { value: "6", label: "Domaines d'expertise" },
+  { value: "9", label: "Domaines d'expertise" },
   { value: "100%", label: "Engagement" },
 ];
 
@@ -50,11 +50,11 @@ export const services: Service[] = [
     image: "/img/net/villa-pool.jpg",
   },
   {
-    slug: "conseil-accompagnement",
+    slug: "conseil-orientation-mediation",
     icon: "Handshake",
-    title: "Conseil & Accompagnement",
-    desc: "Un accompagnement personnalisé tout au long de vos projets fonciers.",
-    long: "Un interlocuteur unique vous guide à chaque étape : constitution du dossier, interface avec les administrations, arbitrages juridiques. Un accompagnement sur mesure, adapté à vos objectifs et contraintes.",
+    title: "Conseil, Orientation & Médiation",
+    desc: "Conseils, orientations et médiation à chaque étape de vos projets fonciers.",
+    long: "Un interlocuteur unique vous conseille et vous oriente à chaque étape : constitution du dossier, interface avec les administrations, arbitrages juridiques. En cas de désaccord entre parties — héritiers, voisins, vendeurs et acquéreurs — nous conduisons la médiation jusqu'à un accord écrit, avant toute procédure contentieuse.",
     image: "/img/net/handshake.jpg",
   },
   {
@@ -66,20 +66,44 @@ export const services: Service[] = [
     image: "/img/net/land-aerial.jpg",
   },
   {
-    slug: "formation-sensibilisation",
+    slug: "formation-encadrement",
     icon: "GraduationCap",
-    title: "Formation & Sensibilisation",
-    desc: "Sensibilisation aux bonnes pratiques et aux droits fonciers.",
-    long: "Nous formons et sensibilisons particuliers, collectivités et organisations aux droits fonciers et aux bonnes pratiques, pour une culture de la propriété sûre et de la prévention des conflits.",
+    title: "Formation & Encadrement",
+    desc: "Formations, sensibilisation et encadrement des acteurs du foncier.",
+    long: "Nous formons et sensibilisons particuliers, collectivités et organisations aux droits fonciers et aux bonnes pratiques, et assurons l'encadrement des équipes et porteurs de projets dans la durée : modules sur mesure, ateliers pratiques et suivi post-formation.",
     image: "/img/net/library.jpg",
   },
   {
-    slug: "amenagement-urbain",
+    slug: "amenagement-habitat-social",
     icon: "Building2",
-    title: "Aménagement Urbain",
-    desc: "Conseil en aménagement et développement urbain durable.",
-    long: "Nous conseillons sur l'aménagement et le développement urbain durable : lotissements, viabilisation, planification. Une approche qui concilie valorisation économique et équilibre du territoire.",
+    title: "Aménagement & Logements Sociaux",
+    desc: "Aménagement des sites et programmes de logements sociaux.",
+    long: "Nous conduisons l'aménagement des sites — lotissements, bornage, viabilisation, planification — et accompagnons les programmes de logements sociaux, de l'identification du site à l'attribution des parcelles, dans le respect des règles domaniales et urbanistiques.",
     image: "/img/net/construction.jpg",
+  },
+  {
+    slug: "achat-vente-location",
+    icon: "KeyRound",
+    title: "Achat, Vente & Location",
+    desc: "Transactions immobilières sécurisées : achat, vente et location.",
+    long: "Nous accompagnons acquéreurs, vendeurs et locataires de la recherche du bien à la signature : vérification des titres et de la qualité du vendeur, négociation, rédaction et enregistrement des actes. Chaque transaction est sécurisée avant tout versement de fonds.",
+    image: "/img/net/signing.jpg",
+  },
+  {
+    slug: "financement-projets",
+    icon: "Landmark",
+    title: "Financement de Projets",
+    desc: "Intermédiation entre porteurs de projets et sources de financement.",
+    long: "Nous orientons les porteurs de projets de développement vers les financements adaptés et assurons l'intermédiation avec banques, bailleurs et partenaires : structuration du dossier, mise en relation, négociation et suivi jusqu'au déblocage des fonds.",
+    image: "/img/net/office.jpg",
+  },
+  {
+    slug: "projets-sociaux-environnementaux",
+    icon: "Leaf",
+    title: "Projets Sociaux & Environnementaux",
+    desc: "Montage de projets de développement social et environnemental.",
+    long: "Du diagnostic au dossier bancable : étude du besoin, montage technique et financier, cadre juridique et foncier, indicateurs de suivi. Nous montons et encadrons les projets de développement social et environnemental portés par collectivités, associations et investisseurs privés.",
+    image: "/img/net/fields.jpg",
   },
 ];
 
@@ -160,7 +184,8 @@ export const sectors = [
 export const partners = [
   { src: "/img/partner-chad.avif", name: "République du Tchad" },
   { src: "/img/partner-ue.jpg", name: "Union européenne" },
-  { src: "/img/partner-totalenergies.png", name: "TotalEnergies" },
+  { src: "/img/partner-staroil.jpg", name: "Star Oil Group Tchad" },
+  { src: "/img/partner-anvolt.jpg", name: "ANVOL-T" },
   { src: "/img/partner-thumb.avif", name: "UNICEF" },
   { src: "/img/extra.avif", name: "PAM" },
 ];

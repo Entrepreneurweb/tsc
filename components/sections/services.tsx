@@ -7,13 +7,15 @@ import {
   Map,
   GraduationCap,
   Building2,
+  KeyRound,
+  Landmark,
+  Leaf,
   ArrowUpRight,
   type LucideIcon,
 } from "lucide-react";
 import { services } from "@/lib/site";
 import { Pattern } from "@/components/pattern";
 import { SectionHead } from "@/components/section-head";
-import { cn } from "@/lib/utils";
 
 export const serviceIcons: Record<string, LucideIcon> = {
   ShieldCheck,
@@ -22,10 +24,10 @@ export const serviceIcons: Record<string, LucideIcon> = {
   Map,
   GraduationCap,
   Building2,
+  KeyRound,
+  Landmark,
+  Leaf,
 };
-
-// bento rhythm on large screens: wide/narrow, narrow/wide, wide/narrow
-const spans = ["lg:col-span-2", "", "", "lg:col-span-2", "lg:col-span-2", ""];
 
 export function Services() {
   return (
@@ -39,11 +41,11 @@ export function Services() {
           label="Nos expertises"
           title={
             <>
-              Six métiers, une seule exigence&nbsp;:{" "}
+              Neuf métiers, une seule exigence&nbsp;:{" "}
               <span className="serif-i text-gilded">la sécurité de votre foncier.</span>
             </>
           }
-          intro="Une gamme complète de prestations pour sécuriser, valoriser et transmettre votre patrimoine foncier et immobilier."
+          intro="Du conseil à la transaction, de l'aménagement au financement : une gamme complète de prestations pour sécuriser, valoriser et développer votre patrimoine et vos projets."
         />
 
         <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -53,16 +55,13 @@ export function Services() {
               <Link
                 key={s.slug}
                 href={`/services#${s.slug}`}
-                className={cn(
-                  "reveal group relative isolate flex min-h-[340px] flex-col justify-between overflow-hidden border border-cream/10 p-7 sm:min-h-[380px] sm:p-8",
-                  spans[i],
-                )}
+                className="reveal group relative isolate flex min-h-[340px] flex-col justify-between overflow-hidden border border-cream/10 p-7 sm:min-h-[380px] sm:p-8"
               >
                 <Image
                   src={s.image}
                   alt=""
                   fill
-                  sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 66vw"
+                  sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 33vw"
                   className="-z-10 object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-110"
                 />
                 <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy-ink via-navy-ink/75 to-navy-ink/30 transition-opacity duration-500 group-hover:opacity-90" />

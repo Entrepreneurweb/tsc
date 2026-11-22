@@ -13,7 +13,7 @@ export function ServicesDetailed() {
 
       {/* Quick index */}
       <div className="wrap relative">
-        <nav aria-label="Nos services" className="grid grid-cols-2 gap-px border border-line bg-line sm:grid-cols-3 lg:grid-cols-6">
+        <nav aria-label="Nos services" className="grid grid-cols-2 gap-px border border-line bg-line sm:grid-cols-3">
           {services.map((s, i) => {
             const Icon = serviceIcons[s.icon];
             return (

@@ -30,7 +30,7 @@ export function Partners({ overlap = false }: { overlap?: boolean }) {
             </h2>
           </div>
 
-          <ul className="mt-8 grid grid-cols-2 gap-px border-t border-line bg-line sm:mt-10 lg:mt-0 lg:grid-cols-5 lg:border-t-0">
+          <ul className="mt-8 grid grid-cols-2 gap-px border-t border-line bg-line sm:mt-10 lg:mt-0 lg:grid-cols-3 xl:grid-cols-6 lg:border-t-0">
             {partners.map((p, i) => (
               <li
                 key={p.name}
